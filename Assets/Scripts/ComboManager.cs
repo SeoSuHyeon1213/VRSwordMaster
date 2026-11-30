@@ -26,8 +26,8 @@ public class ComboManager : MonoBehaviour
     [Header("Game HUD")]
     [Tooltip("게임 씬 콤보 표시까지의 거리 (HP 표시와 같은 3m)")]
     [SerializeField] private float hudDistance = 3f;
-    [Tooltip("시선 기준 높이. HP 표시는 +1.0m 이므로 그 바로 아래")]
-    [SerializeField] private float hudHeight = 0.65f;
+    [Tooltip("시선 기준 높이. HP 표시(+1.0m 중심, 두 줄)의 아랫줄과 겹치지 않도록 그 아래에 둔다")]
+    [SerializeField] private float hudHeight = 0.4f;
     [SerializeField] private float punchScale = 1.18f;
 
     Canvas comboCanvas;

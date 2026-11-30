@@ -11,11 +11,19 @@ public class AlternatingVideoPlayer : MonoBehaviour
     [Header("Fever Time")]
     [SerializeField] private VideoClip feverClip;
     [SerializeField] private int feverComboThreshold = 10;
+    [Tooltip("피버 배경 영상이 너무 밝아 노트가 묻히지 않도록 피버 중 Skybox 노출을 이 값으로 낮춘다 (기본 노출 대비 배율)")]
+    [SerializeField, Range(0.1f, 1f)] private float feverBrightness = 0.6f;
+    [SerializeField] private float brightnessFadeSpeed = 3f;
 
     private float elapsed;
     private int currentIndex;
     private bool isFever;
     private double resumeTime;
+
+    private static readonly int ExposureId = Shader.PropertyToID("_Exposure");
+    private Material skyboxInstance;
+    private float baseExposure = 1f;
+    private float currentBrightness = 1f;
 
     private void Awake()
     {
@@ -23,6 +31,34 @@ public class AlternatingVideoPlayer : MonoBehaviour
         {
             videoPlayer = GetComponent<VideoPlayer>();
         }
+
+        // 원본 머티리얼 에셋을 건드리지 않도록 Skybox 복사본에서 노출을 조절한다
+        if (RenderSettings.skybox != null && RenderSettings.skybox.HasProperty(ExposureId))
+        {
+            skyboxInstance = new Material(RenderSettings.skybox);
+            baseExposure = skyboxInstance.GetFloat(ExposureId);
+            RenderSettings.skybox = skyboxInstance;
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (skyboxInstance != null)
+        {
+            Destroy(skyboxInstance);
+        }
+    }
+
+    private void UpdateBrightness()
+    {
+        if (skyboxInstance == null)
+        {
+            return;
+        }
+
+        float target = isFever ? feverBrightness : 1f;
+        currentBrightness = Mathf.MoveTowards(currentBrightness, target, brightnessFadeSpeed * Time.unscaledDeltaTime);
+        skyboxInstance.SetFloat(ExposureId, baseExposure * currentBrightness);
     }
 
     private void OnEnable()
@@ -46,6 +82,7 @@ public class AlternatingVideoPlayer : MonoBehaviour
         }
 
         UpdateFever();
+        UpdateBrightness();
         if (isFever)
         {
             return;
