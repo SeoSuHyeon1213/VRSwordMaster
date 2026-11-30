@@ -116,3 +116,6 @@ InitTestScene*.unity*
 
 # Intro video recordings
 IntroVideo/Recordings/
+
+# Intro video raw recordings (large, backed up separately)
+IntroVideo/Recordings/
