@@ -35,6 +35,14 @@ public class Spawner : MonoBehaviour
     [Tooltip("싱크 보정 (초). 노트가 소리보다 먼저 도착하면 값을 올리고, 늦게 도착하면 내림. Quest 오디오 출력 지연은 보통 0.03~0.1초")]
     public float syncOffset = 0f;
 
+    [Header("Note Thinning")]
+    [Tooltip("Normal 난이도에서 노트를 빼는 확률 (0 = 전부 나옴, 0.4 = 약 40% 제외)")]
+    [Range(0f, 0.9f)] public float normalSkipChance = 0.35f;
+    [Range(0f, 0.9f)] public float hardSkipChance = 0f;
+    [Range(0f, 0.9f)] public float expertSkipChance = 0f;
+    [Tooltip("켜면 같은 곡·난이도는 매번 같은 노트가 빠져서 연습이 가능함. 끄면 플레이마다 달라짐")]
+    public bool fixedThinningPattern = true;
+
     // 오디오 재생 위치를 부드럽게 보간한 곡 시각 (syncOffset 적용). 채보 노트는 이 값으로 위치를 계산
     public float SongTime => songClock - syncOffset;
 
@@ -44,6 +52,7 @@ public class Spawner : MonoBehaviour
     private BeatChart currentChart;
     private BeatChart.Level currentLevel;
     private int nextNoteIndex;
+    private bool[] skipNote;
     private Vector3 hitCenter;
     private Vector3 towardPlayer;
     private Vector3 playerRight;
@@ -210,7 +219,53 @@ public class Spawner : MonoBehaviour
         hitCenter = playerPos - towardPlayer * hitDistance;
         appearDistance = Mathf.Max(playerToSpawner - hitDistance, 1f);
 
-        Debug.Log($"[Spawner] Beat Sage chart: {currentChart.name} ({currentLevel.difficulty}, {currentLevel.notes.Count} notes)");
+        int kept = BuildSkipList();
+        Debug.Log($"[Spawner] Beat Sage chart: {currentChart.name} ({currentLevel.difficulty}, {kept}/{currentLevel.notes.Count} notes)");
+    }
+
+    float SkipChanceFor(string difficulty)
+    {
+        switch (difficulty)
+        {
+            case "Normal": return normalSkipChance;
+            case "Hard": return hardSkipChance;
+            case "Expert": return expertSkipChance;
+            default: return 0f;
+        }
+    }
+
+    // 확률에 따라 뺄 노트를 미리 정해 둔다. 남는 노트 수를 돌려준다
+    int BuildSkipList()
+    {
+        int count = currentLevel.notes.Count;
+        skipNote = new bool[count];
+
+        float chance = SkipChanceFor(currentLevel.difficulty);
+        if (chance <= 0f) return count;
+
+        System.Random rng = fixedThinningPattern
+            ? new System.Random(StableHash(currentChart.name + "/" + currentLevel.difficulty))
+            : new System.Random();
+
+        int kept = 0;
+        for (int i = 0; i < count; i++)
+        {
+            skipNote[i] = rng.NextDouble() < chance;
+            if (!skipNote[i]) kept++;
+        }
+
+        return kept;
+    }
+
+    // string.GetHashCode 는 실행마다 달라질 수 있어 직접 계산
+    static int StableHash(string s)
+    {
+        unchecked
+        {
+            int h = 23;
+            foreach (char c in s) h = h * 31 + c;
+            return h;
+        }
     }
 
     Vector3 GetPlayerPosition()
@@ -261,8 +316,9 @@ public class Spawner : MonoBehaviour
             float timeUntilHit = note.time - songTime;
             if (timeUntilHit > lookAhead) break;
 
-            nextNoteIndex++;
-            // 너무 늦은 노트(이미 지나간 시점)는 건너뜀
+            int index = nextNoteIndex++;
+            // 확률로 뺀 노트와 너무 늦은 노트(이미 지나간 시점)는 건너뜀
+            if (skipNote != null && index < skipNote.Length && skipNote[index]) continue;
             if (timeUntilHit < -0.1f) continue;
 
             SpawnChartNote(note, timeUntilHit);
