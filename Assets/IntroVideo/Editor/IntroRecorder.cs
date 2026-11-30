@@ -13,7 +13,7 @@ namespace IntroVideo
     // Tools > Intro Video 메뉴.
     //  Alt+R : 녹화 시작/정지 (1인칭 + 3인칭 두 파일을 동시에 녹화, 소리는 1인칭 파일에 포함)
     //  Alt+V : Game 뷰 미리보기 1인칭 <-> 3인칭
-    //  Alt+1~4 : 3인칭 앵글 (뒤 / 옆 / 위 / 앞)
+    //  Alt+1~4 : 3인칭 앵글 고정 (뒤 / 오른쪽 45도 / 위 / 왼쪽 45도). Alt+0 : 자동 순환으로 복귀
     // 결과물: 프로젝트 폴더/IntroVideo/Recordings/Take_날짜시간_FirstPerson.mp4, _Cinematic.mp4
     [InitializeOnLoad]
     public static class IntroRecorder
@@ -70,13 +70,15 @@ namespace IntroVideo
         [MenuItem(Root + "미리보기 1인칭 ↔ 3인칭 &v", false, 40)]
         static void TogglePreview() => IntroSpectatorRig.PreviewCinematic = !IntroSpectatorRig.PreviewCinematic;
 
+        [MenuItem(Root + "3인칭 앵글/자동 순환 &0", false, 59)] static void ShotAuto() { IntroSpectatorRig.AutoCycle = true; IntroSpectatorRig.PreviewCinematic = true; }
         [MenuItem(Root + "3인칭 앵글/뒤 &1", false, 60)] static void ShotBehind() => SetShot(IntroSpectatorRig.CineShot.Behind);
-        [MenuItem(Root + "3인칭 앵글/옆 &2", false, 61)] static void ShotSide() => SetShot(IntroSpectatorRig.CineShot.Side);
+        [MenuItem(Root + "3인칭 앵글/오른쪽 45도 &2", false, 61)] static void ShotRight() => SetShot(IntroSpectatorRig.CineShot.RightQuarter);
         [MenuItem(Root + "3인칭 앵글/위 (탑뷰) &3", false, 62)] static void ShotTop() => SetShot(IntroSpectatorRig.CineShot.TopDown);
-        [MenuItem(Root + "3인칭 앵글/앞 &4", false, 63)] static void ShotFront() => SetShot(IntroSpectatorRig.CineShot.Front);
+        [MenuItem(Root + "3인칭 앵글/왼쪽 45도 &4", false, 63)] static void ShotLeft() => SetShot(IntroSpectatorRig.CineShot.LeftQuarter);
 
         static void SetShot(IntroSpectatorRig.CineShot shot)
         {
+            IntroSpectatorRig.AutoCycle = false;
             IntroSpectatorRig.Shot = shot;
             IntroSpectatorRig.PreviewCinematic = true;
         }
