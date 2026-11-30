@@ -8,6 +8,9 @@ public static class MusicSelection
     // 인트로 화면에 위에서부터 표시되는 순서
     public static readonly string[] Difficulties = { "Expert", "Hard", "Normal" };
 
+    // 저장된 선택이 없을 때 쓰는 난이도
+    public const string DefaultDifficulty = "Normal";
+
     private const string DifficultyPrefKey = "SelectedDifficulty";
     private static string selectedDifficulty;
 
@@ -18,10 +21,10 @@ public static class MusicSelection
         {
             if (selectedDifficulty == null)
             {
-                selectedDifficulty = PlayerPrefs.GetString(DifficultyPrefKey, Difficulties[0]);
+                selectedDifficulty = PlayerPrefs.GetString(DifficultyPrefKey, DefaultDifficulty);
                 if (System.Array.IndexOf(Difficulties, selectedDifficulty) < 0)
                 {
-                    selectedDifficulty = Difficulties[0];
+                    selectedDifficulty = DefaultDifficulty;
                 }
             }
 
