@@ -448,11 +448,9 @@ public class MusicSelectionUI : MonoBehaviour
         viewportRt.sizeDelta = new Vector2(430f, 210f);
         viewportRt.anchoredPosition = new Vector2(0f, -22f);
 
-        var maskImage = viewportObj.AddComponent<Image>();
-        maskImage.color = new Color(0f, 0f, 0f, 0.001f);
-
-        var mask = viewportObj.AddComponent<Mask>();
-        mask.showMaskGraphic = false;
+        // 스텐실 Mask 는 VR 눈 버퍼 등 스텐실이 없는 렌더 타깃에서 카드와 곡 이름을 통째로 가리므로
+        // 사각형으로만 자르는 RectMask2D 를 쓴다 (TextMeshPro 도 지원)
+        viewportObj.AddComponent<RectMask2D>();
 
         var trackObj = new GameObject("MusicTrack");
         trackObj.transform.SetParent(viewportObj.transform, false);
