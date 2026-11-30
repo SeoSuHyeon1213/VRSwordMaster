@@ -23,7 +23,16 @@ public class ComboManager : MonoBehaviour
     [SerializeField] private Vector2 canvasSize = new Vector2(520f, 160f);
     [SerializeField] private float canvasScale = 0.004f;
 
+    [Header("Game HUD")]
+    [Tooltip("게임 씬 콤보 표시까지의 거리 (HP 표시와 같은 3m)")]
+    [SerializeField] private float hudDistance = 3f;
+    [Tooltip("시선 기준 높이. HP 표시는 +1.0m 이므로 그 바로 아래")]
+    [SerializeField] private float hudHeight = 0.65f;
+    [SerializeField] private float punchScale = 1.18f;
+
     Canvas comboCanvas;
+    Canvas hudCanvas;
+    Vector3 punchBaseScale = Vector3.one;
     TextMeshProUGUI comboText;
     TextMeshProUGUI fallbackComboText;
     Text legacyComboText;
@@ -111,6 +120,7 @@ public class ComboManager : MonoBehaviour
         legacyComboText = null;
         comboTargetTransform = null;
         usingSceneComboTarget = false;
+        hudCanvas = null;
 
         if (scene.name == "GameScene" && TryFindSceneComboTarget(out TextMeshProUGUI tmpText, out Text legacyText, out RectTransform targetTransform))
         {
@@ -118,6 +128,8 @@ public class ComboManager : MonoBehaviour
             legacyComboText = legacyText;
             comboTargetTransform = targetTransform;
             usingSceneComboTarget = true;
+            punchBaseScale = targetTransform.localScale;
+            hudCanvas = MakeWorldSpaceHud(targetTransform);
 
             if (comboCanvas != null)
             {
@@ -133,6 +145,7 @@ public class ComboManager : MonoBehaviour
         }
 
         comboText = fallbackComboText;
+        if (comboText != null) punchBaseScale = comboText.rectTransform.localScale;
 
         if (comboCanvas != null)
         {
@@ -204,6 +217,45 @@ public class ComboManager : MonoBehaviour
         }
 
         return false;
+    }
+
+    // 씬의 콤보 UI 가 Screen Space 캔버스면 VR 에서 100m 앞에 머리에 붙어 보이므로
+    // HP 표시처럼 시선 앞 3m 의 World Space 캔버스로 바꾼다
+    Canvas MakeWorldSpaceHud(RectTransform target)
+    {
+        Canvas canvas = target.GetComponentInParent<Canvas>(true);
+        if (canvas == null) return null;
+        canvas = canvas.rootCanvas;
+
+        if (canvas.renderMode != RenderMode.WorldSpace)
+        {
+            canvas.renderMode = RenderMode.WorldSpace;
+
+            var canvasRt = canvas.GetComponent<RectTransform>();
+            canvasRt.sizeDelta = canvasSize;
+            canvasRt.localScale = Vector3.one * canvasScale;
+
+            // 화면 위쪽에 맞춰 둔 위치 대신 캔버스 가운데에 놓는다
+            target.anchorMin = target.anchorMax = new Vector2(0.5f, 0.5f);
+            target.anchoredPosition = Vector2.zero;
+        }
+
+        Camera cam = Camera.main;
+        if (cam != null) canvas.worldCamera = cam;
+        return canvas;
+    }
+
+    void LateUpdate()
+    {
+        if (hudCanvas == null) return;
+
+        Camera cam = Camera.main;
+        if (cam == null) return;
+
+        Transform head = cam.transform;
+        hudCanvas.transform.SetPositionAndRotation(
+            head.position + head.forward * hudDistance + head.up * hudHeight,
+            head.rotation);
     }
 
     bool HasComboName(GameObject obj)
@@ -310,14 +362,15 @@ public class ComboManager : MonoBehaviour
         if (legacyComboText != null) legacyComboText.color = color;
     }
 
+    // 현재 크기가 아니라 처음 크기를 기준으로 키웠다 되돌린다.
+    // (연속 콤보로 코루틴이 중간에 끊겨도 크기가 계속 커지지 않게)
     IEnumerator PunchScale()
     {
         RectTransform target = comboTargetTransform != null ? comboTargetTransform : comboText != null ? comboText.rectTransform : null;
         if (target == null) yield break;
 
-        Vector3 originalScale = target.localScale;
-        target.localScale = originalScale * 1.18f;
+        target.localScale = punchBaseScale * punchScale;
         yield return new WaitForSeconds(0.12f);
-        target.localScale = originalScale;
+        target.localScale = punchBaseScale;
     }
 }
