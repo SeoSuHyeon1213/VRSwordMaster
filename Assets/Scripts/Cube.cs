@@ -11,6 +11,20 @@ public class Cube : MonoBehaviour
 
     private bool missStarted = false;
 
+    // 채보 노트: 프레임 시간을 누적하지 않고 곡 시각으로 위치를 직접 계산 (프레임 끊김에도 싱크 유지)
+    private Spawner songClockSource;
+    private Vector3 hitPosition;
+    private Vector3 awayFromPlayer;
+    private float hitTime;
+
+    public void FollowSongClock(Spawner source, Vector3 hitPos, Vector3 away, float noteHitTime)
+    {
+        songClockSource = source;
+        hitPosition = hitPos;
+        awayFromPlayer = away.normalized;
+        hitTime = noteHitTime;
+    }
+
     public void SetAnyDirection(bool value)
     {
         AnyDirection = value;
@@ -24,7 +38,14 @@ public class Cube : MonoBehaviour
 
     void Update()
     {
-        transform.position += Time.deltaTime * transform.forward * -speed;
+        if (songClockSource != null)
+        {
+            transform.position = hitPosition + awayFromPlayer * ((hitTime - songClockSource.SongTime) * speed);
+        }
+        else
+        {
+            transform.position += Time.deltaTime * transform.forward * -speed;
+        }
 
         if (!missStarted)
         {

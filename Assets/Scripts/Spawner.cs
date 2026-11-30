@@ -1,6 +1,8 @@
 using UnityEngine;
 using VRBeats;
 
+// 노트(Cube)보다 먼저 실행되어야 같은 프레임의 곡 시각으로 노트 위치를 계산함
+[DefaultExecutionOrder(-50)]
 public class Spawner : MonoBehaviour
 {
     [Header("Cubes")]
@@ -30,6 +32,14 @@ public class Spawner : MonoBehaviour
     public float gridSpacingY = 0.4f;
     [Tooltip("격자 가장 아랫줄의 높이 (m)")]
     public float gridBottomHeight = 0.9f;
+    [Tooltip("싱크 보정 (초). 노트가 소리보다 먼저 도착하면 값을 올리고, 늦게 도착하면 내림. Quest 오디오 출력 지연은 보통 0.03~0.1초")]
+    public float syncOffset = 0f;
+
+    // 오디오 재생 위치를 부드럽게 보간한 곡 시각 (syncOffset 적용). 채보 노트는 이 값으로 위치를 계산
+    public float SongTime => songClock - syncOffset;
+
+    private float songClock;
+    private bool songClockStarted;
 
     private BeatChart currentChart;
     private BeatChart.Level currentLevel;
@@ -180,6 +190,8 @@ public class Spawner : MonoBehaviour
     void SetupChart()
     {
         nextNoteIndex = 0;
+        songClock = 0f;
+        songClockStarted = false;
         if (currentLevel == null)
         {
             Debug.Log($"[Spawner] No Beat Sage chart for '{audioSource.clip.name}', using beat detection.");
@@ -210,9 +222,37 @@ public class Spawner : MonoBehaviour
         return cam != null ? cam.transform.position : Vector3.zero;
     }
 
+    // AudioSource.timeSamples 는 오디오 버퍼 단위로 띄엄띄엄 갱신되므로
+    // 프레임 시간으로 진행시키면서 실제 재생 위치 쪽으로 조금씩 보정한다
+    void UpdateSongClock()
+    {
+        float audioTime = (float)audioSource.timeSamples / audioSource.clip.frequency;
+
+        if (!songClockStarted)
+        {
+            songClock = audioTime;
+            songClockStarted = true;
+            return;
+        }
+
+        songClock += Time.deltaTime;
+
+        float drift = audioTime - songClock;
+        if (Mathf.Abs(drift) > 0.1f)
+        {
+            songClock = audioTime; // 크게 어긋나면(로딩 끊김 등) 즉시 맞춤
+        }
+        else
+        {
+            songClock += drift * 0.1f;
+        }
+    }
+
     void UpdateChart()
     {
-        float songTime = (float)audioSource.timeSamples / audioSource.clip.frequency;
+        UpdateSongClock();
+
+        float songTime = SongTime;
         float lookAhead = appearDistance / Mathf.Max(noteSpeed, 0.01f);
 
         while (nextNoteIndex < currentLevel.notes.Count)
@@ -256,6 +296,7 @@ public class Spawner : MonoBehaviour
         {
             cube.speed = noteSpeed;
             cube.SetAnyDirection(anyDirection);
+            cube.FollowSongClock(this, hitPos, -towardPlayer, note.time);
         }
     }
 
