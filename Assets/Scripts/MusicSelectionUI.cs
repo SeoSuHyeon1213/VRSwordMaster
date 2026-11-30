@@ -168,7 +168,7 @@ public class MusicSelectionUI : MonoBehaviour
         CreateTitle(panelRoot, $"<size=60%>{GetTitle(GetCurrentOption())}</size>\nSELECT DIFFICULTY");
 
         string[] difficulties = MusicSelection.Difficulties;
-        const float rowSpacing = 112f;
+        const float rowSpacing = 104f;
         float top = -22f + (difficulties.Length - 1) * rowSpacing * 0.5f;
 
         for (int i = 0; i < difficulties.Length; i++)

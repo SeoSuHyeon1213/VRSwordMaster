@@ -7179,3 +7179,2110 @@ MonoBehaviour:
       lineLayer: 0
       type: 1
       cutDirection: 5
+  - difficulty: Normal
+    notes:
+    - time: 6.029129
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 20.590572
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 20.750315
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 20.92002
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 21.08094
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 21.240849
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 21.409712
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 22.060028
+      lineIndex: 1
+      lineLayer: 2
+      type: 0
+      cutDirection: 0
+    - time: 22.38978
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 22.880337
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 23.039549
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 23.36946
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 23.689543
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 23.859444
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 24.019903
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 24.180164
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 24.340572
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 24.669176
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 24.99957
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 25.159855
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 25.489399
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 25.650536
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 25.970997
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 26.299206
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 26.790012
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 26.950703
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 27.279354
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 7
+    - time: 27.610054
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 28.09084
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 28.259493
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 28.59058
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 28.74952
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 28.910995
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 29.240341
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 29.39987
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 29.559492
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 29.729176
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 29.890383
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 30.049147
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 30.220741
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 30.700726
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 30.869398
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 31.190212
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 31.519987
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 31.67977
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 32.17097
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 32.499775
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 32.820637
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 33.3095
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 33.479996
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 33.800285
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 34.130978
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 34.619633
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 34.779587
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 35.110935
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 35.269283
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 35.42996
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 35.76094
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 35.91935
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 36.080177
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 36.40973
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 36.899902
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 37.22072
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 37.3903
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 37.710938
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 38.530872
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 38.69098
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 39.01956
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 39.340954
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 39.829113
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 40.320244
+      lineIndex: 3
+      lineLayer: 2
+      type: 1
+      cutDirection: 8
+    - time: 42.43985
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 42.929276
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 43.249012
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 43.58039
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 43.899433
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 44.23014
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 44.54921
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 44.720276
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 44.880142
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 45.209538
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 5
+    - time: 45.3696
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 45.530807
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 45.85974
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 46.180584
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 46.509727
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 46.83939
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 47.160484
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 47.489643
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 47.809658
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 48.140533
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 48.140533
+      lineIndex: 0
+      lineLayer: 2
+      type: 0
+      cutDirection: 0
+    - time: 48.790325
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 49.110733
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 49.440273
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 49.760933
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 50.090523
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 50.420425
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 50.73992
+      lineIndex: 1
+      lineLayer: 2
+      type: 0
+      cutDirection: 0
+    - time: 51.390995
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 51.72079
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 52.050934
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 52.53038
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 52.859116
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 53.349255
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 53.99992
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 54.319973
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 54.649536
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 54.980946
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 55.299137
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 55.630756
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 55.94978
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 56.27931
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 7
+    - time: 56.60044
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 56.770958
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 56.93042
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 57.250114
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 57.91014
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 58.230495
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 58.56014
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 58.71977
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 59.21057
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 59.529655
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 59.85966
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 60.179035
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 60.50978
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 60.66963
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 61.160877
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 61.80989
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 62.14042
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 62.459053
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 63.77073
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 65.07089
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 66.8593
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 67.66935
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 68.47978
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 68.96907
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 69.460526
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 69.78043
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 70.27037
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 70.7609
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 71.079025
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 71.57098
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 72.05936
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 72.39024
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 72.8709
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 73.36063
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 73.68959
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 74.17056
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 75.47003
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 75.96073
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 76.29024
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 77.260376
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 77.59007
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 77.74936
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 78.07937
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 78.890854
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 79.04905
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 79.36912
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 79.86078
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 80.18935
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 80.510475
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 80.66951
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 81.15984
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 81.810326
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 82.30041
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 82.45964
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 83.269905
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 83.440735
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 83.76042
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 83.92042
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 8
+    - time: 94.80034
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 94.96021
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 95.94043
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 5
+    - time: 100.159706
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 104.86994
+      lineIndex: 2
+      lineLayer: 2
+      type: 1
+      cutDirection: 0
+    - time: 105.3592
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 106.16979
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 106.329315
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 107.630684
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 108.76989
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 108.92993
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 109.249306
+      lineIndex: 2
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 109.73993
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 113.149414
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 113.64041
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 113.9603
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 114.29092
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 114.450584
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 114.77095
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 115.259544
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 115.750305
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 6
+    - time: 116.06984
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 116.39051
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 116.71996
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 116.879326
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 117.03934
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 117.37019
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 117.530975
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 117.69049
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 118.0192
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 118.34063
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 118.65929
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 118.98914
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 119.15072
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 119.30993
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 119.639885
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 119.80092
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 119.9602
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 120.12052
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 120.6108
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 120.77061
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 120.93049
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 121.260414
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 121.41924
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 121.58082
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 121.740395
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 121.899734
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 122.229836
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 122.38989
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 122.5497
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 122.71073
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 122.86913
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 123.04043
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 123.19963
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 123.360085
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 123.52047
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 123.67912
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 124.97961
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 125.139694
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 125.3004
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 125.789055
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 126.110825
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 126.91912
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 127.400085
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 128.21007
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 128.70059
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 129.02052
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 129.51009
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 129.67099
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 129.98962
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 130.79922
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 130.96072
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 131.27925
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 131.60977
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 131.75914
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 132.09021
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 132.24957
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 132.57053
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 133.37964
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 133.87071
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 134.67079
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 134.8294
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 135.1592
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 135.47968
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 135.9599
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 136.12935
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 136.28964
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 136.44958
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 136.77016
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 137.25972
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 137.41974
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 137.73953
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 138.22995
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 138.54922
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 138.7106
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 139.0299
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 139.8405
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 140.00095
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 8
+    - time: 140.3208
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 141.12993
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 141.6098
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 142.4194
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 142.58058
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 142.89998
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 143.70961
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 144.0291
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 144.18906
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 145.00093
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 145.48044
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 145.96991
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 146.29028
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 146.60905
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 146.77026
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 147.25975
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 147.57904
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 147.73979
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 148.87033
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 149.34961
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 150.15913
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 150.32085
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 150.64014
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 7
+    - time: 150.9705
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 151.45001
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 151.61021
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 151.92953
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 7
+    - time: 152.4193
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 152.74092
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 152.89906
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 153.06084
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 153.53995
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4
+    - time: 154.03055
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 154.19089
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 154.509
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 154.82938
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 154.99933
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 155.31981
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 7
+    - time: 155.48003
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 155.64006
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 155.7999
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 155.95956
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 156.11925
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 156.29039
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 156.44911
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 156.61092
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 156.7707
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 156.93019
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 157.09097
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 6
+    - time: 157.57028
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 158.05984
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 5
+    - time: 158.37979
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 158.86098
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 159.03009
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 159.51016
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 159.67061
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 160.15015
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 160.47044
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 160.64029
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 160.96072
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 161.76059
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 161.92049
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 162.2404
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 162.73071
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 163.05072
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 163.21037
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 163.37039
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 163.53038
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 164.02058
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 164.17981
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 164.34099
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 164.49908
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 164.66006
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 164.82079
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 164.97958
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 165.13931
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 165.29904
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 165.46045
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 165.63068
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 165.94908
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 166.10916
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 166.27068
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 166.43013
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 166.59068
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 166.74913
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 166.91061
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 167.06927
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 167.2308
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 167.39932
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 169.96912
+      lineIndex: 2
+      lineLayer: 2
+      type: 1
+      cutDirection: 8
+    - time: 178.63986
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 178.63986
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 178.96098
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 179.11954
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 179.27977
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 179.44086
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 179.60056
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 179.76924
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 179.92091
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 180.24977
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 180.72968
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 180.88988
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 181.20908
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 181.37054
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 181.6904
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 182.16913
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 182.6609
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 182.81908
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 183.13913
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 183.2998
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 183.45964
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 183.61967
+      lineIndex: 2
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 183.77982
+      lineIndex: 1
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 183.93912
+      lineIndex: 0
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 184.1009
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 184.58083
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 184.7403
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 185.06042
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 185.39003
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 185.551
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 185.70985
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 185.86937
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 186.02948
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 186.34991
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 8
+    - time: 186.51035
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 186.66982
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 186.8303
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 186.98938
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 187.14941
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 187.3105
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 187.46933
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 187.62912
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 187.79012
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 187.95082
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 190.581
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 190.581
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 194.86037
+      lineIndex: 3
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 195.03088
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 195.51903
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 195.8504
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 196.66985
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 197.17038
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 198.15999
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 0
+    - time: 198.15999
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 0
+    - time: 198.31921
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 198.4901
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 198.98906
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 0
+    - time: 199.15982
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 0
+    - time: 199.32062
+      lineIndex: 2
+      lineLayer: 0
+      type: 1
+      cutDirection: 1
+    - time: 199.49031
+      lineIndex: 1
+      lineLayer: 0
+      type: 0
+      cutDirection: 1
+    - time: 199.82072
+      lineIndex: 3
+      lineLayer: 1
+      type: 1
+      cutDirection: 8
+    - time: 200.15976
+      lineIndex: 0
+      lineLayer: 1
+      type: 0
+      cutDirection: 4

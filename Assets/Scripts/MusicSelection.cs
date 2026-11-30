@@ -6,7 +6,7 @@ public static class MusicSelection
     public static string SelectedTitle { get; private set; }
 
     // 인트로 화면에 위에서부터 표시되는 순서
-    public static readonly string[] Difficulties = { "Expert", "Hard" };
+    public static readonly string[] Difficulties = { "Expert", "Hard", "Normal" };
 
     private const string DifficultyPrefKey = "SelectedDifficulty";
     private static string selectedDifficulty;
