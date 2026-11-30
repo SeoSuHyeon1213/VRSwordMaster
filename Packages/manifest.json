@@ -5,6 +5,8 @@
     "com.unity.inputsystem": "1.18.0",
     "com.unity.learn.iet-framework": "5.0.2",
     "com.unity.multiplayer.center": "1.0.1",
+    "com.unity.pipeline": "1.0.1",
+    "com.unity.recorder": "5.1.8",
     "com.unity.render-pipelines.universal": "17.3.0",
     "com.unity.timeline": "1.8.10",
     "com.unity.xr.androidxr-openxr": "1.1.0",
@@ -49,7 +51,6 @@
     "com.unity.modules.video": "1.0.0",
     "com.unity.modules.vr": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
-    "com.unity.modules.xr": "1.0.0",
-    "com.unity.pipeline": "1.0.1"
+    "com.unity.modules.xr": "1.0.0"
   }
 }

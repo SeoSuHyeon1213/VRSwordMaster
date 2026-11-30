@@ -1,0 +1,25 @@
+{
+    "name": "IntroVideo.Editor",
+    "rootNamespace": "IntroVideo",
+    "references": [
+        "IntroVideo.Runtime",
+        "Unity.Recorder",
+        "Unity.Recorder.Base",
+        "Unity.Recorder.Editor"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.recorder",
+            "expression": "4.0.0",
+            "define": "INTRO_RECORDER"
+        }
+    ],
+    "noEngineReferences": false
+}

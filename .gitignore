@@ -113,3 +113,6 @@ InitTestScene*.unity*
 
 # Burst build debug info
 *_BurstDebugInformation_DoNotShip/
+
+# Intro video recordings
+IntroVideo/Recordings/
